@@ -21,7 +21,7 @@
     "mandatory": true,
     "published_at": "2026-11-17T12:02:37Z"
   },
-  "signature": "HMQYg0tzrIM2cZTHeYlJ0F5P1jXk2OMGuTD8JKCMtbyekbP8kXEX4pj0FB+IR91sXkBYaw36C2+3JBA2B5U9Cg==",
+  "signature": "jbiIpcTCHyWUaQ0LfnFlY3pjPcAzWHgF2Et3SKz5zuhTQ9qj3OHPpgkBvVAXcuBc2qTCBUDvMyVSXnePAJXaBA==",
   "eft_match": {
     "product": "eft-match",
     "platform": "windows-x64",
@@ -40,13 +40,13 @@
     "product": "eft-match-module",
     "platform": "windows-x64",
     "abi": 3,
-    "version": "3.0.0",
-    "minimum_toolkit_version": "3.1.2",
+    "version": "3.2.1",
+    "minimum_toolkit_version": "3.1.3",
     "package_format": "dll",
     "download_url": "https://eft-match-modules.arley-efootball-toolkit.workers.dev/v1/eft-match/module",
     "download_auth": "eft-license-v1",
-    "sha256": "af93666bd71f4374c2abb187794669b8b688969ee14d8a145c7eab17285e134c",
-    "size_bytes": 18781016
+    "sha256": "c4f4619ec1030f721023820fa9095cde24e4448010a71f695468770f386ee3b4",
+    "size_bytes": 18832216
   },
   "notes_en": "• The match monitor now follows P2P matches from Game Plan to kickoff without ending them early. We also fixed inflated packet loss readings at the start of a match.\n• In Region Selector, you can choose individual cities or select an entire country.\n• Server Center makes each server’s IP, country, ping and filter status easier to read. Block or allow a server directly in the list. Open its menu to edit, delete or allow only that server.\n• In My Game, the expanded player card brings artwork, stats, positions and skills together and adapts to smaller windows.\n• In Community, animated borders follow the square avatar, and profile details are easier to read in light mode.\n• Steam and Xbox PC now have their own icons and equal prominence when you launch the game. Xbox PC appears when the game is installed on that platform. If the launch fails, the app shows an error.\n• In Scout 1v1, you can filter opponents by their highest ranking when career history is available."
 }
