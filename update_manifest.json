@@ -2,13 +2,13 @@
   "schema": 1,
   "product": "efootball-toolkit-pro",
   "channel": "stable",
-  "version": "3.1.3",
-  "published_at": "2026-12-03T18:33:57Z",
-  "download_url": "https://matchdesk-updates.matchdesk-clientes.workers.dev/v1/updates/MatchDesk-Pro-v3.1.3.zip",
+  "version": "3.1.4",
+  "published_at": "2026-12-11T13:23:30Z",
+  "download_url": "https://matchdesk-updates.matchdesk-clientes.workers.dev/v1/updates/MatchDesk-Pro-v3.1.4.zip",
   "package_format": "zip-onedir",
-  "sha256": "276818F2636F6DDC1E84CB7D80D2AADEFE7F99190959A6F0AB3AF2C65A4A77AA",
-  "size_bytes": 28023014,
-  "notes": "Compatibilidade com eFootball 6.2 (Meu Jogo e Cartas):\n• Leitura completa de nomes, retratos, miniaturas e pacotes visuais da atualização 6.2 na Steam, restaurando o catálogo de jogadores no Meu Jogo, na Prancheta e no Raio-X Tático.\n• Correção de fundos, animações, molduras/pedestais de ímpeto e ordem de camadas em cartas Epic, Big Time, ShowTime, Highlight e POTW (visualização completa e Prancheta).\n\nHotkeys Globais, Raio-X Tático em Overlay e Atalhos da Partida:\n• Novo menu Hotkeys em Detalhes > Atalhos da Partida para configurar teclas globais que funcionam sobre o jogo (tela cheia ou janela sem borda): abrir ou fechar Overlay do Monitor, Overlay do Scout, Overlay do Raio-X Tático, ativar ou desativar Liga e Rank mais alto, marcar ou liberar adversário, alternar Filtro 1v1 Scout e silenciar ou reativar sons de partida.\n• Nova janela de Raio-X Tático em overlay direto sobre o eFootball (arrastável, com ajuste de transparência, alternância entre Plano Principal e Subtática Oculta, atualização ao vivo dos nomes dos jogadores e fechamento por ESC ou hotkey), além do novo card Raio-X Tático em Atalhos da Partida com opção de abertura automática.\n• Novo atalho rápido Liga e Rank mais alto em Atalhos da Partida: ative ou desative os 6 dados do Scout em 1 clique; quando desativado, cancela consultas pendentes e não realiza nenhum acesso ao processo ou à memória do jogo.\n\nEstabilidade do Monitor e Traduções:\n• Corrigido o loop de reconfirmações fantasmas (00:00 / 00:01) e apitos repetidos durante quedas e tentativas de reconexão P2P, mantendo o Veredito oficial da conexão anexado à partida real sem atrasar revanches imediatas no mesmo servidor.\n• Traduções revisadas e atualizadas nos 13 idiomas para todas as novas opções, hotkeys e overlays.",
+  "sha256": "44C1B91E9FE09288C3C6F3871DAA2E09063DA351459A06A47D7141ACCEB03D12",
+  "size_bytes": 28651476,
+  "notes": "• O monitor agora acompanha a partida P2P do Plano de Jogo ao pontapé inicial sem encerrá-la antes da hora. Também corrigimos leituras de perda de pacotes artificialmente altas no início da partida.\n• No Seletor de Região, você pode escolher cidades específicas ou selecionar o país inteiro.\n• A Central de Servidores destaca o IP, o país, o ping e o estado de cada filtro. Você pode bloquear ou liberar um servidor direto na lista. O menu da linha reúne as ações de editar, excluir e liberar apenas aquele servidor.\n• Em Meu Jogo, a carta ampliada reúne a arte, as estatísticas, as posições e as habilidades do jogador. A ficha também se adapta a janelas menores.\n• Na Comunidade, as bordas animadas acompanham o contorno do avatar quadrado. Os detalhes do perfil ficaram mais legíveis no tema claro.\n• Ao iniciar o jogo, Steam e Xbox PC aparecem com seus próprios ícones e o mesmo destaque. O Xbox PC só aparece quando o jogo está instalado nessa plataforma. Se a abertura falhar, o app mostra o erro.\n• No Scout 1v1, você pode filtrar adversários pela melhor posição que já alcançaram no ranking, quando houver histórico de carreira.",
   "mandatory": true,
   "android": {
     "version": "3.0.0",
@@ -21,7 +21,7 @@
     "mandatory": true,
     "published_at": "2026-11-17T12:02:37Z"
   },
-  "signature": "D6PhI97Cz9owLpC/Iw7gMPScfVHFCp50Mnl44etwI3RlfwkUCwKMOzyiKcIDxbYwsL/CVnuBabWMMIv+tYO+CQ==",
+  "signature": "HMQYg0tzrIM2cZTHeYlJ0F5P1jXk2OMGuTD8JKCMtbyekbP8kXEX4pj0FB+IR91sXkBYaw36C2+3JBA2B5U9Cg==",
   "eft_match": {
     "product": "eft-match",
     "platform": "windows-x64",
@@ -48,5 +48,5 @@
     "sha256": "af93666bd71f4374c2abb187794669b8b688969ee14d8a145c7eab17285e134c",
     "size_bytes": 18781016
   },
-  "notes_en": "eFootball 6.2 Compatibility (My Squad and Cards):\n• Full support for eFootball 6.2 Steam local packages, restoring player names, portraits, thumbnails and card artwork across My Squad, Squad Board and Tactical X-Ray.\n• Fixed backgrounds, card animations, booster pedestals and layer ordering for Epic, Big Time, ShowTime, Highlight and POTW cards (full view and Squad Board).\n\nGlobal Hotkeys, Tactical X-Ray Overlay and Match Shortcuts:\n• New Hotkeys menu in Details > Match Shortcuts to bind global keys that work directly over the game (borderless or fullscreen): toggle Monitor Overlay, Scout Overlay, Tactical X-Ray Overlay, Highest League & Rank, mark or release opponent, toggle 1v1 Scout Filter and mute or unmute match sounds.\n• New topmost Tactical X-Ray overlay window over eFootball (draggable, adjustable transparency, Main Plan and Hidden Sub-Tactic switching, live player name updates, ESC or hotkey close), plus a new Tactical X-Ray card in Match Shortcuts with optional auto-open on match.\n• New Highest League & Rank quick toggle in Match Shortcuts: turn all 6 Scout stats on or off in 1 click; when turned off, cancels any active lookup and never accesses the game process or memory.\n\nMonitor Stability and Translations:\n• Fixed phantom match re-confirmations (00:00 / 00:01) and repeated beeps during P2P disconnects and reconnection attempts, ensuring the Official Connection Verdict attaches to the real match without delaying instant rematches on the same server.\n• Updated and verified translations across all 13 languages for all new controls, hotkeys and overlays."
+  "notes_en": "• The match monitor now follows P2P matches from Game Plan to kickoff without ending them early. We also fixed inflated packet loss readings at the start of a match.\n• In Region Selector, you can choose individual cities or select an entire country.\n• Server Center makes each server’s IP, country, ping and filter status easier to read. Block or allow a server directly in the list. Open its menu to edit, delete or allow only that server.\n• In My Game, the expanded player card brings artwork, stats, positions and skills together and adapts to smaller windows.\n• In Community, animated borders follow the square avatar, and profile details are easier to read in light mode.\n• Steam and Xbox PC now have their own icons and equal prominence when you launch the game. Xbox PC appears when the game is installed on that platform. If the launch fails, the app shows an error.\n• In Scout 1v1, you can filter opponents by their highest ranking when career history is available."
 }
