@@ -2,13 +2,13 @@
   "schema": 1,
   "product": "efootball-toolkit-pro",
   "channel": "stable",
-  "version": "3.1.4",
-  "published_at": "2026-12-11T13:23:30Z",
-  "download_url": "https://matchdesk-updates.matchdesk-clientes.workers.dev/v1/updates/MatchDesk-Pro-v3.1.4.zip",
+  "version": "3.2.0",
+  "published_at": "2026-12-21T02:19:11Z",
+  "download_url": "https://matchdesk-updates.matchdesk-clientes.workers.dev/v1/updates/MatchDesk-Pro-v3.2.0.zip",
   "package_format": "zip-onedir",
-  "sha256": "44C1B91E9FE09288C3C6F3871DAA2E09063DA351459A06A47D7141ACCEB03D12",
-  "size_bytes": 28651476,
-  "notes": "• O monitor agora acompanha a partida P2P do Plano de Jogo ao pontapé inicial sem encerrá-la antes da hora. Também corrigimos leituras de perda de pacotes artificialmente altas no início da partida.\n• No Seletor de Região, você pode escolher cidades específicas ou selecionar o país inteiro.\n• A Central de Servidores destaca o IP, o país, o ping e o estado de cada filtro. Você pode bloquear ou liberar um servidor direto na lista. O menu da linha reúne as ações de editar, excluir e liberar apenas aquele servidor.\n• Em Meu Jogo, a carta ampliada reúne a arte, as estatísticas, as posições e as habilidades do jogador. A ficha também se adapta a janelas menores.\n• Na Comunidade, as bordas animadas acompanham o contorno do avatar quadrado. Os detalhes do perfil ficaram mais legíveis no tema claro.\n• Ao iniciar o jogo, Steam e Xbox PC aparecem com seus próprios ícones e o mesmo destaque. O Xbox PC só aparece quando o jogo está instalado nessa plataforma. Se a abertura falhar, o app mostra o erro.\n• No Scout 1v1, você pode filtrar adversários pela melhor posição que já alcançaram no ranking, quando houver histórico de carreira.",
+  "sha256": "468E9D51209996727A1D7A8430F32E3FD38C69C871491DB83E63E0346C586C9B",
+  "size_bytes": 31995140,
+  "notes": "• Novo Farm contra IA. Escolha a dificuldade e deixe o modo Inteligente percorrer os eventos e pular os já concluídos. A IA joga por você. O modo A contínuo também está disponível.\n• Veja o tutorial no painel do farm. Para começar, ative o Controle automático nas configurações do evento e mantenha o jogo aberto, sem minimizar. Pressione F8 para parar.\n• Quer desligar o PC ao concluir os eventos ou se o farm travar? Ative essas opções no painel. Você terá 60 segundos para cancelar antes que o Windows feche os programas à força.\n• Nova aba Desempenho em Adversários. Filtre até 200 partidas P2P e PSP por período e modo, acompanhe o ping semanal e compartilhe relatórios individuais em texto ou imagem.\n• Em Rede e Overlay, veja uma prévia sobre o campo enquanto ajusta o layout, a transparência e as informações exibidas durante a partida.\n• No Raio-X Tático, o Scout tenta carregar novamente as setas de condição e o OVR se a primeira leitura falhar na Steam ou no Xbox PC.\n• Na Comunidade, veja quem está farmando com IA e confirme o destinatário antes de enviar um convite de conversa. As reações e os emojis ficaram maiores.\n• Corrigimos um problema que podia silenciar mensagens com o app minimizado. O novo aviso mostra quem escreveu e abre a conversa com um clique.\n• Melhoramos a resposta do app ao fechar o eFootball. O aviso de atualização opcional agora só aparece depois que a janela principal abre.",
   "mandatory": true,
   "android": {
     "version": "3.0.0",
@@ -21,20 +21,20 @@
     "mandatory": true,
     "published_at": "2026-11-17T12:02:37Z"
   },
-  "signature": "jbiIpcTCHyWUaQ0LfnFlY3pjPcAzWHgF2Et3SKz5zuhTQ9qj3OHPpgkBvVAXcuBc2qTCBUDvMyVSXnePAJXaBA==",
+  "signature": "T9dGPlIQAkBZPsYo9pej6B92alSvqfuM6N7bSq1McRvfMfUZ+HSb0DTKekv5GYzmtT9junmRlcfZpECoHCEPDA==",
   "eft_match": {
     "product": "eft-match",
     "platform": "windows-x64",
-    "version": "3.1.2",
-    "build_number": 17,
+    "version": "3.1.3",
+    "build_number": 18,
     "download_url": "https://eft-match-downloads.arley-efootball-toolkit.workers.dev/v1/eft-match/EFT-MATCH.zip",
     "package_format": "zip-onedir",
-    "sha256": "2B82BCEFC9A00BFE3E58FFC6AFF232BE8B0C6B54FE718A2B03D32896B77057F7",
-    "size_bytes": 22290494,
-    "notes": "• Novos dados de Liga mais alta e Rank mais alto (PvP) no overlay do adversário para Steam e Xbox PC, com indicador de carregamento ao vivo e formatação de milhares no rank (ex.: 193.226).\n• Instalação e remoção automática do certificado MatchDesk pelo aplicativo (Mais opções > Certificado MatchDesk), com escolha inicial para ativar os 6 dados ou manter os 4 dados anteriores.\n• Novos avisos de licença expirada com opção \"Não mostrar novamente\", atalho direto para renovar no Portal do Cliente e botão \"Já renovei, validar agora\".\n• Correção na abertura da janela após confirmar o UAC e recuperação imediata ao reabrir o aplicativo.\n• Correção na consulta de liga e rank mais altos em PCs com pequeno atraso no relógio do Windows.\n• Traduções revisadas e atualizadas nos 13 idiomas.",
+    "sha256": "B89A862D666FD1307684AFC2A1BE38CD5772B4BB6CE996ECF98C111004178860",
+    "size_bytes": 24966559,
+    "notes": "• Novo painel de setas de condição e OVR. Na preparação do 1v1, clique em “Ver setas e OVR” para comparar titulares e reservas dos dois times.\n• Na Steam e no Xbox PC, o Scout tenta novamente se a primeira leitura falhar e mostra um diagnóstico caso os dados continuem indisponíveis.\n• O Scout agora lembra o tamanho e a posição da janela. Na primeira abertura, o painel fica centralizado e a tela de ativação ocupa menos espaço.\n• Com a licença ativa, o Scout passa da nova tela de abertura direto para o painel, sem exibir a tela de ativação.\n• Na Comunidade, confirme o destinatário antes de enviar um convite de conversa. Os emojis e as reações ficaram maiores, e você pode ver quem está farmando com IA no Pro.\n• Corrigimos um problema que podia silenciar mensagens com o Scout minimizado. Clique no novo aviso para abrir a conversa.",
     "mandatory": true,
-    "notes_en": "• New Highest League and Highest Rank (PvP) cards in the opponent overlay for Steam and Xbox PC, with live loading feedback and thousands formatting for ranks (e.g., 193.226).\n• Automatic MatchDesk certificate installation and removal inside the app (More options > MatchDesk Certificate), with a first-run choice to enable all 6 stats or keep the previous 4 stats.\n• New expired-license notices with a \"Do not show again\" option, direct renewal shortcut to the Customer Portal, and an \"I already renewed, validate now\" button.\n• Fixed window visibility after accepting the UAC prompt and reliable window restore when reopening the app.\n• Fixed highest league and rank lookups on PCs with minor Windows clock skew.\n• Reviewed and updated translations across all 13 languages.",
-    "published_at": "2026-12-01T22:31:08.140890Z"
+    "notes_en": "• New condition arrows and OVR panel. During 1v1 match preparation, click “View arrows and OVR” to compare starters and substitutes on both teams.\n• On Steam and Xbox PC, Scout retries if the first attempt fails and shows a diagnostic message if the data is still unavailable.\n• Scout now remembers your window size and position. The main window opens centered on first launch, and the activation screen takes up less space.\n• New startup screen. If your license is active, Scout takes you straight to the dashboard without briefly showing the activation screen.\n• In Community, confirm the recipient before sending a chat invite. Emojis and reactions are larger, and you can see who is farming vs AI in Pro.\n• Fixed an issue that could silence messages when Scout was minimized. Click the redesigned notification to open the chat.",
+    "published_at": "2026-12-21T02:19:13.600717Z"
   },
   "eft_match_module": {
     "product": "eft-match-module",
@@ -48,5 +48,5 @@
     "sha256": "c4f4619ec1030f721023820fa9095cde24e4448010a71f695468770f386ee3b4",
     "size_bytes": 18832216
   },
-  "notes_en": "• The match monitor now follows P2P matches from Game Plan to kickoff without ending them early. We also fixed inflated packet loss readings at the start of a match.\n• In Region Selector, you can choose individual cities or select an entire country.\n• Server Center makes each server’s IP, country, ping and filter status easier to read. Block or allow a server directly in the list. Open its menu to edit, delete or allow only that server.\n• In My Game, the expanded player card brings artwork, stats, positions and skills together and adapts to smaller windows.\n• In Community, animated borders follow the square avatar, and profile details are easier to read in light mode.\n• Steam and Xbox PC now have their own icons and equal prominence when you launch the game. Xbox PC appears when the game is installed on that platform. If the launch fails, the app shows an error.\n• In Scout 1v1, you can filter opponents by their highest ranking when career history is available."
+  "notes_en": "• New AI match farming. Choose your difficulty and let Smart mode work through events and skip completed ones. The AI plays for you. Repeat A mode is also available.\n• Watch the tutorial in the farming panel. Turn on Auto Control in Event Settings and keep the game open without minimizing it. Press F8 to stop.\n• You can set your PC to shut down when all events are complete or if farming gets stuck. You have 60 seconds to cancel before Windows force-closes your apps.\n• New Performance tab in Opponents. Filter up to 200 P2P and PSP matches by date and mode, track weekly ping and share individual match reports as text or images.\n• In Network & Overlay, preview your overlay on the pitch as you adjust the layout, transparency and match information.\n• In Tactical X-Ray, Scout now retries if it cannot load condition arrows and OVR on the first attempt on Steam or Xbox PC.\n• In Community, see who is farming vs AI and confirm the recipient before sending a chat invite. Reactions and emojis are now larger.\n• Fixed an issue that could silence messages when the app was minimized. The redesigned notification shows the sender and opens the chat in one click.\n• The app stays more responsive when you close eFootball. Optional update prompts now wait until the main window opens."
 }
