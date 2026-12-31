@@ -2,13 +2,13 @@
   "schema": 1,
   "product": "efootball-toolkit-pro",
   "channel": "stable",
-  "version": "3.2.0",
-  "published_at": "2026-12-21T02:19:11Z",
-  "download_url": "https://matchdesk-updates.matchdesk-clientes.workers.dev/v1/updates/MatchDesk-Pro-v3.2.0.zip",
+  "version": "3.2.2",
+  "published_at": "2026-12-31T14:51:59Z",
+  "download_url": "https://matchdesk-updates.matchdesk-clientes.workers.dev/v1/updates/MatchDesk-Pro-v3.2.2.zip",
   "package_format": "zip-onedir",
-  "sha256": "468E9D51209996727A1D7A8430F32E3FD38C69C871491DB83E63E0346C586C9B",
-  "size_bytes": 31995140,
-  "notes": "• Novo Farm contra IA. Escolha a dificuldade e deixe o modo Inteligente percorrer os eventos e pular os já concluídos. A IA joga por você. O modo A contínuo também está disponível.\n• Veja o tutorial no painel do farm. Para começar, ative o Controle automático nas configurações do evento e mantenha o jogo aberto, sem minimizar. Pressione F8 para parar.\n• Quer desligar o PC ao concluir os eventos ou se o farm travar? Ative essas opções no painel. Você terá 60 segundos para cancelar antes que o Windows feche os programas à força.\n• Nova aba Desempenho em Adversários. Filtre até 200 partidas P2P e PSP por período e modo, acompanhe o ping semanal e compartilhe relatórios individuais em texto ou imagem.\n• Em Rede e Overlay, veja uma prévia sobre o campo enquanto ajusta o layout, a transparência e as informações exibidas durante a partida.\n• No Raio-X Tático, o Scout tenta carregar novamente as setas de condição e o OVR se a primeira leitura falhar na Steam ou no Xbox PC.\n• Na Comunidade, veja quem está farmando com IA e confirme o destinatário antes de enviar um convite de conversa. As reações e os emojis ficaram maiores.\n• Corrigimos um problema que podia silenciar mensagens com o app minimizado. O novo aviso mostra quem escreveu e abre a conversa com um clique.\n• Melhoramos a resposta do app ao fechar o eFootball. O aviso de atualização opcional agora só aparece depois que a janela principal abre.",
+  "sha256": "B07A4FE563BDC2B567A80DAAF0CBB37CC5752364B540182FABBCF6E0F7797F77",
+  "size_bytes": 35661473,
+  "notes": "• A Farm Inteligente agora pode pedir ajuda à IA quando a leitura local falha, inclusive em menus novos. Ela usa o objetivo da farm, a dificuldade e os últimos passos para tentar avançar. Se a decisão for incerta, a farm aguarda.\n• Você escolhe se permite enviar recortes ou uma imagem reduzida do menu e o contexto ao serviço externo. Para mudar a escolha, pare a farm e abra Inteligente → ⓘ → Privacidade.\n• Melhoramos a leitura em árabe e em telas ultrawide, a seleção de clube e dificuldade, o avanço entre desafios e a coleta de recompensas. O leitor pode receber correções com a farm em andamento.\n• A estimativa de ping usa o início da partida como referência. No monitor e no overlay, você pode alternar para UDP Konami quando o IP da partida responder ao teste.\n• Com Port Mirroring, o monitor detecta o console automaticamente e acompanha mudanças de IP. A configuração manual continua disponível.\n• Revimos os destinos do Region Selector. A Central de Servidores mostra a porta de teste e identifica regiões estimadas com ≈. O catálogo compartilhado ajuda a reconhecer novos servidores.\n• Ligue para amigos na Comunidade. Com o Scout ativo, entre na sala de voz da partida pelo overlay, sem toque de chamada. Escolha entrada automática, manual ou desligada. O microfone só abre quando os dois entram.\n• A voz tenta P2P e pode usar um servidor de apoio. O selo indica a rota ativa. Ajuste microfone, saída de áudio, volume e redução de ruído no mesmo painel. Em P2P, o outro jogador pode ver seu IP.\n• A Central de Ferramentas reúne atualizações, complementos e tutoriais. Nos atalhos, um cadeado indica o que exige o Scout.\n• Melhoramos o redimensionamento da janela e as mensagens de ativação. Se o relógio do Windows estiver incorreto, o aviso explica como corrigir.",
   "mandatory": true,
   "android": {
     "version": "3.0.0",
@@ -21,32 +21,32 @@
     "mandatory": true,
     "published_at": "2026-11-17T12:02:37Z"
   },
-  "signature": "T9dGPlIQAkBZPsYo9pej6B92alSvqfuM6N7bSq1McRvfMfUZ+HSb0DTKekv5GYzmtT9junmRlcfZpECoHCEPDA==",
+  "signature": "0Z+0uzDVsfiWpWoQYnN5bBv+fTvQ5DHaSMiEv6NkYHr+NulL48UZm33Ly1rnjPKa62l7WwYj34NFVAdL9nX+Cw==",
   "eft_match": {
     "product": "eft-match",
     "platform": "windows-x64",
-    "version": "3.1.3",
-    "build_number": 18,
+    "version": "3.1.4",
+    "build_number": 19,
     "download_url": "https://eft-match-downloads.arley-efootball-toolkit.workers.dev/v1/eft-match/EFT-MATCH.zip",
     "package_format": "zip-onedir",
-    "sha256": "B89A862D666FD1307684AFC2A1BE38CD5772B4BB6CE996ECF98C111004178860",
-    "size_bytes": 24966559,
-    "notes": "• Novo painel de setas de condição e OVR. Na preparação do 1v1, clique em “Ver setas e OVR” para comparar titulares e reservas dos dois times.\n• Na Steam e no Xbox PC, o Scout tenta novamente se a primeira leitura falhar e mostra um diagnóstico caso os dados continuem indisponíveis.\n• O Scout agora lembra o tamanho e a posição da janela. Na primeira abertura, o painel fica centralizado e a tela de ativação ocupa menos espaço.\n• Com a licença ativa, o Scout passa da nova tela de abertura direto para o painel, sem exibir a tela de ativação.\n• Na Comunidade, confirme o destinatário antes de enviar um convite de conversa. Os emojis e as reações ficaram maiores, e você pode ver quem está farmando com IA no Pro.\n• Corrigimos um problema que podia silenciar mensagens com o Scout minimizado. Clique no novo aviso para abrir a conversa.",
+    "sha256": "C54009E44C8B4BEC2FE8C8AEB3943BB27AB244A7EF8C9B83C57BE389C5E25F6A",
+    "size_bytes": 28326031,
+    "notes": "• Ligue para amigos na Comunidade pelo ícone de telefone. Você pode desativar o recebimento de chamadas nas configurações de áudio.\n• Quando o chat da partida é confirmado, o overlay mostra a sala de voz disponível e avisa quando o adversário entra. A sala não toca como uma ligação e dispensa amizade na Comunidade.\n• Escolha entrada automática, manual ou desligada. No modo manual, use Entrar na voz no overlay. O microfone só abre quando os dois entram.\n• A voz tenta uma conexão P2P e pode usar um servidor de apoio se a conexão direta falhar. O selo P2P ou Servidor mostra a rota ativa. Em P2P, o outro jogador pode ver seu IP.\n• Se a conexão cair durante a partida, o Scout tenta reconectar sem exigir que você selecione os dispositivos outra vez.\n• Chamadas de amigos e voz da partida compartilham as configurações de áudio. Escolha microfone e saída, ajuste ganho e volume ou ative a redução de ruído com RNNoise.\n• Enquanto aguarda o adversário na sala, você ainda pode receber chamadas de amigos. O chat também faz menos consultas em segundo plano durante a busca.",
     "mandatory": true,
-    "notes_en": "• New condition arrows and OVR panel. During 1v1 match preparation, click “View arrows and OVR” to compare starters and substitutes on both teams.\n• On Steam and Xbox PC, Scout retries if the first attempt fails and shows a diagnostic message if the data is still unavailable.\n• Scout now remembers your window size and position. The main window opens centered on first launch, and the activation screen takes up less space.\n• New startup screen. If your license is active, Scout takes you straight to the dashboard without briefly showing the activation screen.\n• In Community, confirm the recipient before sending a chat invite. Emojis and reactions are larger, and you can see who is farming vs AI in Pro.\n• Fixed an issue that could silence messages when Scout was minimized. Click the redesigned notification to open the chat.",
-    "published_at": "2026-12-21T02:19:13.600717Z"
+    "notes_en": "• Call friends in Community using the phone icon. You can turn off incoming calls in audio settings.\n• Once match chat is confirmed, the overlay shows when the voice room is available and when your opponent joins. There is no ringtone and you do not need to be friends.\n• Choose automatic entry, manual entry or off. In manual mode, select Join voice in the overlay. Your microphone only opens when both players join.\n• Voice tries a P2P connection first and can use a relay server if the direct connection fails. A P2P or Server badge shows the active route. With P2P, the other player can see your IP.\n• If voice disconnects during a match, Scout tries to reconnect without making you select your devices again.\n• Friend calls and match voice share audio settings. Choose your microphone and output, adjust gain and volume, or enable RNNoise noise reduction.\n• You can still receive calls from friends while waiting for your opponent in the room. Chat also makes fewer background requests during the search.",
+    "published_at": "2026-12-31T14:51:59.352399Z"
   },
   "eft_match_module": {
     "product": "eft-match-module",
     "platform": "windows-x64",
     "abi": 3,
-    "version": "3.2.1",
+    "version": "3.2.2",
     "minimum_toolkit_version": "3.1.3",
     "package_format": "dll",
     "download_url": "https://eft-match-modules.arley-efootball-toolkit.workers.dev/v1/eft-match/module",
     "download_auth": "eft-license-v1",
-    "sha256": "c4f4619ec1030f721023820fa9095cde24e4448010a71f695468770f386ee3b4",
-    "size_bytes": 18832216
+    "sha256": "8267fe3d35693896f3ac8197b0824c2f24ba172b2d5b3fe117212196ffba3840",
+    "size_bytes": 18841944
   },
-  "notes_en": "• New AI match farming. Choose your difficulty and let Smart mode work through events and skip completed ones. The AI plays for you. Repeat A mode is also available.\n• Watch the tutorial in the farming panel. Turn on Auto Control in Event Settings and keep the game open without minimizing it. Press F8 to stop.\n• You can set your PC to shut down when all events are complete or if farming gets stuck. You have 60 seconds to cancel before Windows force-closes your apps.\n• New Performance tab in Opponents. Filter up to 200 P2P and PSP matches by date and mode, track weekly ping and share individual match reports as text or images.\n• In Network & Overlay, preview your overlay on the pitch as you adjust the layout, transparency and match information.\n• In Tactical X-Ray, Scout now retries if it cannot load condition arrows and OVR on the first attempt on Steam or Xbox PC.\n• In Community, see who is farming vs AI and confirm the recipient before sending a chat invite. Reactions and emojis are now larger.\n• Fixed an issue that could silence messages when the app was minimized. The redesigned notification shows the sender and opens the chat in one click.\n• The app stays more responsive when you close eFootball. Optional update prompts now wait until the main window opens."
+  "notes_en": "• When local detection fails, Smart Farming can now ask AI for help, even on unfamiliar menus. It uses the farming goal, difficulty and recent steps to suggest the next move. If unsure, it waits.\n• You choose whether to send cropped images or a smaller view of the menu and navigation context to the external service. To change this choice, stop farming and open Smart → ⓘ → Privacy.\n• Improved Arabic and ultrawide screen detection, club and difficulty selection, challenge progression and reward collection. The screen reader can receive fixes while farming is running.\n• Estimated ping now uses the start of the match as a reference. In the monitor and overlay, you can switch to Konami UDP when the match IP responds to the test.\n• With port mirroring, the monitor detects your console automatically and tracks IP changes. Manual setup is still available.\n• Updated Region Selector destinations. The Server Center shows the test port and marks estimated regions with ≈. A shared catalog helps identify new servers.\n• Call friends in Community. With Scout active, join the match voice room from the overlay without a ringtone. Choose automatic entry, manual entry or off. Your microphone only opens when both players join.\n• Voice tries P2P and can use a relay server. A badge shows the active route. Adjust your microphone, audio output, volume and noise reduction in one panel. With P2P, the other player can see your IP.\n• The Tools Center brings together updates, add-ons and tutorials. A lock in match shortcuts shows which features require Scout.\n• Improved window resizing and activation messages. If your Windows clock is incorrect, the message explains how to fix it."
 }
